@@ -111,3 +111,4 @@ MAX_BUILDINGS = 50000          # Limit for large cities
 
 **Krzysztof Marcinkiewicz**  
 [@krzysztt0](https://github.com/krzysztt0)
+# urban-heat-islands-copenhagen
