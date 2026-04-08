@@ -10,8 +10,7 @@ Spatial analysis of urban heat islands in Copenhagen using **real Landsat 8/9 sa
 
 > *Interactive map showing surface temperature per building across Copenhagen — from coolest (blue) to hottest (red).*
 
-<!-- Add a screenshot of your map here -->
-
+![Image](https://github.com/user-attachments/assets/573e1dc9-53c4-403b-a023-d0d34283cf08)
 ---
 
 ## 🛰️ What it does
