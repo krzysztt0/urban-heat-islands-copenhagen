@@ -25,7 +25,7 @@ from rasterio.merge import merge as rio_merge
 from rasterstats import zonal_stats
 
 # Config ------------------------------------------------------------
-CITY = "København, Danmark"
+CITY = "Copenhagen Municipality, Denmark"
 MAX_BUILDINGS = 1000000  # Number of buildings to process (to change if city is very big or if you want to process a subset)
 OUTPUT_DIR = Path("results")
 OUTPUT_DIR.mkdir(exist_ok=True)
@@ -154,8 +154,6 @@ def main():
     print("\n1. Getting city boundary...")
     city_gdf = ox.geocode_to_gdf(CITY)
     city_geom = city_gdf.iloc[0].geometry
-    if city_geom.geom_type == "MultiPolygon":
-        city_geom = max(city_geom.geoms, key=lambda g: g.area)
 
     # Get buildings from OpenStreetMap
     print("\n2. Getting buildings from OpenStreetMap...")
